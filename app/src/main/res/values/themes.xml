@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">#FFFF9500</item>
+        <item name="colorPrimaryDark">#FF1C1C1E</item>
+        <item name="colorAccent">#FFFF9500</item>
+        <item name="android:windowBackground">@color/backgroundDark</item>
+        <item name="android:statusBarColor">@color/backgroundDark</item>
+        <item name="android:navigationBarColor">@color/backgroundDark</item>
+    </style>
+
+    <style name="CalcBtn">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_margin">5dp</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="CalcBtn.Digit" parent="CalcBtn">
+        <item name="android:background">@drawable/bg_digit</item>
+    </style>
+
+    <style name="CalcBtn.Operator" parent="CalcBtn">
+        <item name="android:background">@drawable/bg_operator</item>
+    </style>
+
+    <style name="CalcBtn.Func" parent="CalcBtn">
+        <item name="android:background">@drawable/bg_function</item>
+    </style>
+</resources>
